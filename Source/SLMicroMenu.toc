@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Author: Teelo
 ## Title: Shadowlands Micro Menu
 ## Version: @project-version@
